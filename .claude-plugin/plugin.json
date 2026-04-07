@@ -1,0 +1,16 @@
+{
+  "name": "configuring-tmux",
+  "version": "1.0.0",
+  "description": "Configures tmux status bars, installs frameworks (oh-my-tmux, Catppuccin, tmux-powerline), adds widgets, and sets up multiple status bars for Claude Code.",
+  "author": "ibrahimhka",
+  "license": "MIT",
+  "keywords": ["tmux", "status-bar", "oh-my-tmux", "catppuccin", "widgets", "terminal"],
+  "claude_code": {
+    "skill": "SKILL.md",
+    "min_version": "1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ibrahimhka/claude-skill-configuring-tmux"
+  }
+}
